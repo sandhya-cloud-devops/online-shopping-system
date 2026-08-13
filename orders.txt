@@ -1,0 +1,14 @@
+Order 1 : Laptop
+Order ID : 001
+customer ID : 301
+Product ID : 101
+
+Order 2 : iPhone
+order ID : 002
+customer ID : 302
+product ID : 102
+
+Order 3 : 1+ Tab
+order ID : 003
+customer ID : 303
+product ID : 103
